@@ -1,0 +1,164 @@
+
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8f9;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #145a32;
+    color: white;
+}
+
+/* Top Header */
+.top_header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.logo {
+    width: 120px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.top_header h2 {
+    font-size: 30px;
+    color: white;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #0b3d25;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* Content Sections */
+.content-section {
+    text-align: center;
+    padding: 40px 20px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.content-section h2 {
+    color: #145a32;
+    font-size: 28px;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+
+.content-section p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Image Gallery */
+.gallary {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.gallary img {
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.gallary img:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background-color: #145a32;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+footer h2 {
+    margin-bottom: 15px;
+}
+
+/* Social Media Icons */
+.sicons a {
+    color: white;
+    font-size: 25px;
+    margin: 0 12px;
+    text-decoration: none;
+}
+
+.sicons a:hover {
+    color: #ffd700;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    .top_header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .top_header h2 {
+        font-size: 22px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 15px;
+    }
+
+    .content-section {
+        margin: 10px;
+        padding: 25px 15px;
+    }
+
+    .gallary img {
+        width: 100%;
+        height: 200px;
+    }
+}
